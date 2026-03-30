@@ -1,0 +1,2288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Aether Youth Summit 2026 — Aude. Age. Ascende.</title>
+<meta name="description" content="The Aether Youth Summit 2026 — Premium hybrid MUN at University of Delhi, 8–9 August. ₹1,00,000+ prizes, 8 committees, ECA certification. Aude. Age. Ascende.">
+<meta property="og:title" content="The Aether Youth Summit 2026 — Aude. Age. Ascende.">
+<meta property="og:description" content="Delhi's most distinctive MUN conference. 8–9 August 2026, University of Delhi. Hybrid mode. ₹1L+ prize pool.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aetheryouthsummit.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"The Aether Youth Summit 2026","startDate":"2026-08-08","endDate":"2026-08-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/MixedEventAttendanceMode","location":{"@type":"Place","name":"University of Delhi","address":{"@type":"PostalAddress","addressLocality":"Delhi","addressCountry":"IN"}},"organizer":{"@type":"Organization","name":"The Aether Youth Summit"},"description":"Premium hybrid Model United Nations conference. 8 committees, ₹1L+ prizes, ECA certification."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+
+<style>
+/* ══════════════════════════════════════
+   DESIGN TOKENS — Stellar Broadsheet
+   ══════════════════════════════════════
+   Philosophy: A newspaper printed on
+   obsidian. Gold ink. Space for margins.
+   ══════════════════════════════════════ */
+:root {
+  /* Palette */
+  --void:   #09090e;   /* deep space */
+  --abyss:  #0e0e16;   /* section alt */
+  --rift:   #13131f;   /* card bg */
+  --shore:  #e6ddc8;   /* primary text */
+  --dusk:   #7a7468;   /* muted text */
+  --gold:   #c9a84c;   /* single accent */
+  --glow:   #e4c36a;   /* hover gold */
+  --rule:   rgba(201,168,76,.13); /* dividers */
+  --rule2:  rgba(201,168,76,.06);
+
+  /* Typography */
+  --f-head: 'Fraunces', Georgia, serif;
+  --f-ui:   'Syne', system-ui, sans-serif;
+  --f-body: 'DM Mono', monospace;
+
+  /* Fluid scale — 8pt grid base */
+  --h1: clamp(3.5rem, 8vw, 8.5rem);
+  --h2: clamp(2.2rem, 4.5vw, 4.5rem);
+  --h3: clamp(1.4rem, 2.5vw, 2rem);
+  --body-lg: clamp(.9rem, 1.2vw, 1rem);
+  --body-sm: .78rem;
+  --label:   .62rem;
+
+  /* Spacing — 8pt */
+  --s2: .5rem;   /* 8 */
+  --s3: .75rem;  /* 12 */
+  --s4: 1rem;    /* 16 */
+  --s6: 1.5rem;  /* 24 */
+  --s8: 2rem;    /* 32 */
+  --s10: 2.5rem; /* 40 */
+  --s12: 3rem;   /* 48 */
+  --s16: 4rem;   /* 64 */
+  --s20: 5rem;   /* 80 */
+  --s24: 6rem;   /* 96 */
+
+  /* Motion */
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --ease-in:  cubic-bezier(.7,0,.84,0);
+  --t-fast:   180ms;
+  --t-med:    360ms;
+  --t-slow:   700ms;
+}
+
+/* ══════════════════════════════════════
+   RESET
+   ══════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  background: var(--void);
+  color: var(--shore);
+  font-family: var(--f-body);
+  font-weight: 300;
+  overflow-x: hidden;
+  cursor: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { border: none; background: none; cursor: none; }
+img { display: block; max-width: 100%; }
+
+/* ══════════════════════════════════════
+   CURSOR — precision dot
+   ══════════════════════════════════════ */
+#cur {
+  position: fixed;
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9000;
+  transform: translate(-50%, -50%);
+  will-change: transform;
+  transition: width var(--t-fast), height var(--t-fast), opacity var(--t-fast);
+}
+#cur-ring {
+  position: fixed;
+  width: 28px; height: 28px;
+  border: 1px solid rgba(201,168,76,.35);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 8999;
+  transform: translate(-50%, -50%);
+  will-change: transform;
+}
+body.hovering #cur { width: 14px; height: 14px; opacity: .7; }
+
+/* ══════════════════════════════════════
+   READ PROGRESS
+   ══════════════════════════════════════ */
+#bar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 1px;
+  background: var(--gold);
+  z-index: 9001;
+  width: 0%;
+  will-change: width;
+}
+
+/* ══════════════════════════════════════
+   SCROLLBAR
+   ══════════════════════════════════════ */
+::-webkit-scrollbar { width: 2px; }
+::-webkit-scrollbar-track { background: var(--void); }
+::-webkit-scrollbar-thumb { background: var(--gold); }
+
+/* ══════════════════════════════════════
+   NAV — broadsheet masthead style
+   ══════════════════════════════════════ */
+#nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 800;
+  padding: var(--s6) var(--s10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background var(--t-slow), padding var(--t-med), border-bottom var(--t-slow);
+  border-bottom: 1px solid transparent;
+}
+#nav.scrolled {
+  background: rgba(9,9,14,.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom-color: var(--rule2);
+  padding: var(--s4) var(--s10);
+}
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.nav-logo-title {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .04em;
+  color: var(--shore);
+  line-height: 1;
+}
+.nav-logo-sub {
+  font-family: var(--f-body);
+  font-size: .5rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--s8);
+}
+.nav-links a {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  transition: color var(--t-fast);
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 0;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width var(--t-med) var(--ease-out);
+}
+.nav-links a:hover { color: var(--shore); }
+.nav-links a:hover::after { width: 100%; }
+.nav-reg {
+  font-family: var(--f-ui) !important;
+  font-size: var(--label) !important;
+  font-weight: 700 !important;
+  letter-spacing: .16em !important;
+  text-transform: uppercase !important;
+  color: var(--void) !important;
+  background: var(--gold);
+  padding: .5rem var(--s6);
+  transition: background var(--t-fast) !important;
+  border-bottom: none !important;
+  clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+}
+.nav-reg:hover { background: var(--glow) !important; }
+.nav-reg::after { display: none !important; }
+
+/* HAMBURGER */
+#ham {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: var(--s2);
+  z-index: 900;
+}
+#ham span {
+  display: block;
+  width: 24px; height: 1px;
+  background: var(--shore);
+  transition: transform var(--t-med) var(--ease-out), opacity var(--t-fast);
+  transform-origin: center;
+}
+#ham.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+#ham.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+#ham.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+/* MOBILE OVERLAY */
+#mob-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--abyss);
+  z-index: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s8);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--t-slow) var(--ease-out);
+}
+#mob-overlay.open { opacity: 1; pointer-events: all; }
+#mob-overlay a {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 2.5rem;
+  color: var(--shore);
+  transition: color var(--t-fast);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: color var(--t-fast), opacity var(--t-slow) var(--ease-out), transform var(--t-slow) var(--ease-out);
+}
+#mob-overlay.open a {
+  opacity: 1;
+  transform: translateY(0);
+}
+#mob-overlay.open a:nth-child(1) { transition-delay: .05s; }
+#mob-overlay.open a:nth-child(2) { transition-delay: .10s; }
+#mob-overlay.open a:nth-child(3) { transition-delay: .15s; }
+#mob-overlay.open a:nth-child(4) { transition-delay: .20s; }
+#mob-overlay.open a:nth-child(5) { transition-delay: .25s; }
+#mob-overlay.open a:nth-child(6) { transition-delay: .30s; }
+#mob-overlay.open a:nth-child(7) { transition-delay: .35s; }
+#mob-overlay a:hover { color: var(--gold); }
+#mob-overlay a.mob-reg { color: var(--gold); }
+
+/* ══════════════════════════════════════
+   HERO — newspaper broadsheet front page
+   ══════════════════════════════════════ */
+#hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  position: relative;
+  overflow: hidden;
+  padding-top: 100px;
+}
+
+/* Star field canvas */
+#star-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Broadsheet dateline — top strip */
+.hero-dateline {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--s4) var(--s10);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--dusk);
+}
+.hero-dateline-center {
+  font-family: var(--f-head);
+  font-weight: 800;
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+}
+
+/* Main hero content */
+.hero-main {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1px 360px;
+  gap: 0;
+  padding: var(--s12) var(--s10);
+  align-items: start;
+}
+.hero-col-rule {
+  background: var(--rule);
+  align-self: stretch;
+  margin: 0 var(--s8);
+}
+.hero-eyebrow {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s6);
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+}
+.hero-eyebrow::before {
+  content: '';
+  display: block;
+  width: 16px; height: 1px;
+  background: var(--gold);
+}
+.hero-h1 {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: var(--h1);
+  line-height: .9;
+  letter-spacing: -.04em;
+  color: var(--shore);
+  margin-bottom: var(--s6);
+}
+.hero-h1 em {
+  display: block;
+  font-style: italic;
+  font-weight: 300;
+  font-size: .65em;
+  letter-spacing: -.01em;
+  color: var(--gold);
+  margin-top: .1em;
+}
+.hero-kicker {
+  font-family: var(--f-head);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  color: var(--dusk);
+  line-height: 1.6;
+  max-width: 520px;
+  margin-bottom: var(--s8);
+}
+.hero-cta-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  flex-wrap: wrap;
+}
+.btn-gold {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  background: var(--gold);
+  color: var(--void);
+  padding: .75rem var(--s8);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+  clip-path: polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);
+  transition: background var(--t-fast), transform var(--t-fast);
+  position: relative;
+  overflow: hidden;
+}
+.btn-gold::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent);
+  transform: translateX(-100%);
+  transition: transform .55s ease;
+}
+.btn-gold:hover { background: var(--glow); transform: translateY(-2px); }
+.btn-gold:hover::before { transform: translateX(100%); }
+.btn-ghost {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  border: 1px solid var(--rule);
+  padding: .75rem var(--s8);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+  transition: border-color var(--t-fast), color var(--t-fast), transform var(--t-fast);
+}
+.btn-ghost:hover {
+  border-color: rgba(201,168,76,.5);
+  color: var(--shore);
+  transform: translateY(-2px);
+}
+
+/* Hero right column — meta panel */
+.hero-meta-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.hmp-item {
+  padding: var(--s6) 0 var(--s6) var(--s8);
+  border-bottom: 1px solid var(--rule);
+}
+.hmp-item:first-child { border-top: 1px solid var(--rule); }
+.hmp-label {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  margin-bottom: var(--s2);
+}
+.hmp-val {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--shore);
+  line-height: 1.3;
+}
+.hmp-val.gold { color: var(--gold); }
+
+/* Hero bottom strip — badges */
+.hero-bottom-strip {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  flex-wrap: wrap;
+  padding: var(--s4) var(--s10);
+  border-top: 1px solid var(--rule);
+}
+.hero-badge {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+.hero-badge::before {
+  content: '';
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+  animation: blink 2.4s ease-in-out infinite;
+}
+@keyframes blink { 0%,100%{opacity:1}50%{opacity:.25} }
+.hero-badge.first::before { display: none; }
+.hero-scroll-cue {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dusk);
+}
+.scroll-line {
+  width: 1px;
+  height: 36px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: sdrop 2s ease-in-out infinite;
+}
+@keyframes sdrop {
+  0% { transform: scaleY(0); transform-origin: top; }
+  49% { transform: scaleY(1); transform-origin: top; }
+  50% { transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* ══════════════════════════════════════
+   MARQUEE TICKER
+   ══════════════════════════════════════ */
+.marquee-wrap {
+  overflow: hidden;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: var(--abyss);
+  padding: .85rem 0;
+}
+.marquee-track {
+  display: flex;
+  gap: 0;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+.marquee-track:hover { animation-play-state: paused; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s6);
+  padding: 0 var(--s8);
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  white-space: nowrap;
+}
+.marquee-item.accent { color: var(--gold); }
+.marquee-sep {
+  width: 1px; height: 10px;
+  background: var(--rule);
+}
+
+/* ══════════════════════════════════════
+   SECTION FOUNDATION
+   ══════════════════════════════════════ */
+.section { padding: var(--s24) 0; }
+.section.alt { background: var(--abyss); }
+.w { width: min(100%, 1240px); margin: 0 auto; padding: 0 var(--s10); }
+
+/* Section header pattern */
+.sec-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 var(--s10);
+  align-items: start;
+  margin-bottom: var(--s16);
+  padding-bottom: var(--s8);
+  border-bottom: 1px solid var(--rule);
+}
+.sec-head-num {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 6rem;
+  line-height: .85;
+  color: rgba(201,168,76,.08);
+  letter-spacing: -.05em;
+  user-select: none;
+}
+.sec-head-text {}
+.sec-eyebrow {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s3);
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+.sec-eyebrow::before {
+  content: '';
+  width: 14px; height: 1px;
+  background: var(--gold);
+}
+.sec-h2 {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: var(--h2);
+  line-height: .95;
+  letter-spacing: -.03em;
+  color: var(--shore);
+}
+.sec-h2 em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--gold);
+}
+.sec-sub {
+  font-family: var(--f-head);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(.95rem, 1.5vw, 1.15rem);
+  color: var(--dusk);
+  line-height: 1.65;
+  margin-top: var(--s4);
+  max-width: 500px;
+}
+
+/* ══════════════════════════════════════
+   SCROLL REVEAL SYSTEM
+   ══════════════════════════════════════ */
+.rv {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity .8s var(--ease-out),
+    transform .8s var(--ease-out);
+}
+.rv.in { opacity: 1; transform: none; }
+/* Stagger delays */
+.d1{transition-delay:.06s}.d2{transition-delay:.12s}.d3{transition-delay:.18s}
+.d4{transition-delay:.24s}.d5{transition-delay:.30s}.d6{transition-delay:.36s}
+.d7{transition-delay:.42s}.d8{transition-delay:.48s}
+
+/* ══════════════════════════════════════
+   ABOUT — three-column newspaper
+   ══════════════════════════════════════ */
+.about-cols {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr 1px 1fr;
+  border: 1px solid var(--rule);
+}
+.about-rule { background: var(--rule); }
+.about-col {
+  padding: var(--s8) var(--s8);
+}
+.about-col-num {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  line-height: .9;
+  color: var(--gold);
+  letter-spacing: -.04em;
+  margin-bottom: var(--s3);
+}
+.about-col-lbl {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: var(--s4);
+  margin-bottom: var(--s4);
+}
+.about-col-txt {
+  font-size: var(--body-sm);
+  line-height: 1.85;
+  color: var(--dusk);
+}
+.about-col-txt strong { color: var(--shore); font-weight: 400; }
+
+/* Tags strip */
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+  margin-top: var(--s10);
+  padding-top: var(--s8);
+  border-top: 1px solid var(--rule);
+}
+.about-tag {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  border: 1px solid var(--rule);
+  padding: .3rem var(--s4);
+  transition: border-color var(--t-fast), color var(--t-fast);
+}
+.about-tag:hover {
+  border-color: rgba(201,168,76,.4);
+  color: var(--gold);
+}
+
+/* ══════════════════════════════════════
+   COMMITTEES — vertical index list
+   ══════════════════════════════════════ */
+.comm-index {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--rule);
+}
+.comm-entry {
+  display: grid;
+  grid-template-columns: 56px 2fr 3fr auto;
+  align-items: center;
+  gap: var(--s6);
+  padding: var(--s6) 0;
+  border-bottom: 1px solid var(--rule);
+  transition: background var(--t-fast);
+  position: relative;
+}
+.comm-entry::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(201,168,76,.025);
+  opacity: 0;
+  transition: opacity var(--t-fast);
+  pointer-events: none;
+}
+.comm-entry:hover::before { opacity: 1; }
+.comm-n {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: rgba(201,168,76,.18);
+  text-align: right;
+  padding-right: var(--s4);
+  border-right: 1px solid var(--rule);
+  line-height: 1;
+  transition: color var(--t-fast);
+}
+.comm-entry:hover .comm-n { color: var(--gold); }
+.comm-id-wrap {}
+.comm-id {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s2);
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+.comm-badge {
+  font-size: .5rem;
+  letter-spacing: .1em;
+  background: rgba(201,168,76,.12);
+  color: var(--gold);
+  padding: .15rem .45rem;
+  border-radius: 1px;
+}
+.comm-name {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  color: var(--shore);
+  line-height: 1.2;
+}
+.comm-topic {
+  font-size: var(--body-sm);
+  color: var(--dusk);
+  line-height: 1.65;
+}
+.comm-arrow {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: var(--dusk);
+  white-space: nowrap;
+  transition: color var(--t-fast), transform var(--t-fast);
+}
+.comm-entry:hover .comm-arrow {
+  color: var(--gold);
+  transform: translateX(4px);
+}
+
+/* ══════════════════════════════════════
+   PRIZES — magazine stat layout
+   ══════════════════════════════════════ */
+.prize-hero-strip {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  border: 1px solid var(--rule);
+  margin-bottom: var(--s8);
+}
+.prize-hero-rule { background: var(--rule); }
+.prize-hero-num-cell {
+  padding: var(--s8) var(--s8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.prize-big-num {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: clamp(5rem, 10vw, 9rem);
+  color: var(--gold);
+  line-height: .85;
+  letter-spacing: -.05em;
+}
+.prize-big-lbl {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  margin-top: var(--s3);
+}
+.prize-hero-feature {
+  padding: var(--s8) var(--s8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(201,168,76,.04);
+}
+.prize-feature-icon { font-size: 2.8rem; margin-bottom: var(--s4); }
+.prize-feature-name {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--shore);
+  margin-bottom: var(--s3);
+  line-height: 1.2;
+}
+.prize-feature-desc {
+  font-size: var(--body-sm);
+  color: var(--dusk);
+  line-height: 1.65;
+}
+.prize-feature-tag {
+  display: inline-block;
+  margin-top: var(--s4);
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(201,168,76,.35);
+  padding-bottom: 2px;
+}
+
+.prize-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--rule);
+  border-top: none;
+}
+.prize-cell {
+  padding: var(--s6) var(--s6);
+  border-right: 1px solid var(--rule);
+  border-top: 1px solid var(--rule);
+  transition: background var(--t-fast);
+}
+.prize-cell:nth-child(4n) { border-right: none; }
+.prize-cell:hover { background: rgba(201,168,76,.035); }
+.prize-cell-icon { font-size: 1.6rem; margin-bottom: var(--s4); }
+.prize-cell-name {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--shore);
+  margin-bottom: var(--s2);
+  line-height: 1.2;
+}
+.prize-cell-desc {
+  font-size: var(--label);
+  color: var(--dusk);
+  line-height: 1.65;
+  letter-spacing: .02em;
+}
+
+/* ══════════════════════════════════════
+   BENEFITS — ruled checklist
+   ══════════════════════════════════════ */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--rule);
+}
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s6);
+  padding: var(--s6) var(--s8);
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  transition: background var(--t-fast);
+}
+.benefit-item:nth-child(2n) { border-right: none; }
+.benefit-item:nth-last-child(-n+2) { border-bottom: none; }
+.benefit-item:hover { background: rgba(201,168,76,.03); }
+.benefit-check {
+  width: 20px; height: 20px;
+  border: 1px solid rgba(201,168,76,.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.benefit-check svg { width: 9px; height: 9px; }
+.benefit-title {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--shore);
+  margin-bottom: var(--s2);
+  line-height: 1.2;
+}
+.benefit-desc {
+  font-size: var(--body-sm);
+  color: var(--dusk);
+  line-height: 1.65;
+}
+
+/* ══════════════════════════════════════
+   SCHEDULE — ruled table
+   ══════════════════════════════════════ */
+.sched-nav {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--rule);
+  margin-bottom: var(--s8);
+  width: fit-content;
+}
+.sched-tab {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  padding: .65rem var(--s8);
+  border-right: 1px solid var(--rule);
+  cursor: pointer;
+  transition: color var(--t-fast), background var(--t-fast);
+}
+.sched-tab:last-child { border-right: none; }
+.sched-tab.active {
+  color: var(--shore);
+  background: rgba(201,168,76,.08);
+}
+.sched-pane { display: none; }
+.sched-pane.active { display: block; }
+.sched-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--rule);
+}
+.sched-table tr {
+  border-bottom: 1px solid var(--rule);
+  transition: background var(--t-fast);
+}
+.sched-table tr:last-child { border-bottom: none; }
+.sched-table tr:hover { background: rgba(201,168,76,.03); }
+.sched-table td {
+  padding: var(--s5, 1.25rem) var(--s6);
+  vertical-align: top;
+}
+.td-time {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: var(--gold);
+  white-space: nowrap;
+  width: 130px;
+  padding-top: var(--s6) !important;
+}
+.td-event {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--shore);
+  margin-bottom: var(--s2);
+  line-height: 1.2;
+}
+.td-desc {
+  font-size: var(--body-sm);
+  color: var(--dusk);
+  line-height: 1.55;
+}
+.td-type { width: 90px; padding-top: var(--s6) !important; text-align: right; }
+.stype {
+  display: inline-block;
+  font-family: var(--f-ui);
+  font-size: .5rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: .22rem .55rem;
+}
+.st-c { background: rgba(201,168,76,.14); color: var(--gold); }
+.st-e { background: rgba(80,120,180,.12); color: #7ab0e0; }
+.st-s { background: rgba(120,120,130,.1); color: var(--dusk); }
+.st-a { background: rgba(201,168,76,.22); color: var(--glow); }
+
+/* ══════════════════════════════════════
+   ADVISORY — typographic portrait cards
+   ══════════════════════════════════════ */
+.advisory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid var(--rule);
+  gap: 1px;
+  background: var(--rule);
+}
+.adv-card {
+  background: var(--void);
+  padding: var(--s10) var(--s8) var(--s8);
+  position: relative;
+  overflow: hidden;
+  transition: background var(--t-med);
+}
+.adv-card:hover { background: var(--abyss); }
+/* Ghost letter backdrop */
+.adv-ghost {
+  position: absolute;
+  top: -1rem; right: -1.5rem;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 10rem;
+  line-height: 1;
+  color: rgba(201,168,76,.04);
+  pointer-events: none;
+  letter-spacing: -.06em;
+  user-select: none;
+  transition: color var(--t-med);
+}
+.adv-card:hover .adv-ghost { color: rgba(201,168,76,.07); }
+.adv-card:first-child .adv-ghost { color: rgba(201,168,76,.07); }
+
+/* Monogram pill */
+.adv-mono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px; height: 44px;
+  border: 1px solid rgba(201,168,76,.3);
+  border-radius: 50%;
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: .85rem;
+  color: var(--gold);
+  margin-bottom: var(--s8);
+}
+.adv-lead {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+}
+.adv-lead-badge {
+  font-family: var(--f-ui);
+  font-size: .5rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid rgba(201,168,76,.35);
+  padding: .18rem .5rem;
+  margin-bottom: var(--s8);
+}
+.adv-name {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  color: var(--shore);
+  line-height: 1.05;
+  margin-bottom: var(--s3);
+}
+.adv-role {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s6);
+}
+.adv-rule {
+  width: 28px; height: 1px;
+  background: var(--gold);
+  margin-bottom: var(--s6);
+}
+.adv-bio {
+  font-size: var(--body-sm);
+  color: var(--dusk);
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════════════
+   FOUNDERS
+   ══════════════════════════════════════ */
+.founders-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+.founder-card {
+  background: var(--abyss);
+  padding: var(--s10) var(--s8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s6);
+  transition: background var(--t-med);
+}
+.founder-card:hover { background: var(--rift); }
+.founder-header { display: flex; align-items: center; gap: var(--s6); }
+.founder-mono {
+  width: 60px; height: 68px;
+  background: rgba(201,168,76,.05);
+  border: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 1.4rem;
+  color: rgba(201,168,76,.2);
+  letter-spacing: -.04em;
+  transition: color var(--t-med), background var(--t-med);
+  flex-shrink: 0;
+}
+.founder-card:hover .founder-mono {
+  color: rgba(201,168,76,.45);
+  background: rgba(201,168,76,.08);
+}
+.founder-role {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s2);
+}
+.founder-name {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--shore);
+  line-height: 1.1;
+}
+.founder-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  padding-top: var(--s6);
+  border-top: 1px solid var(--rule);
+}
+.founder-link {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  transition: color var(--t-fast);
+}
+.founder-link:hover { color: var(--gold); }
+.founder-link-ico { font-size: .85rem; width: 14px; text-align: center; }
+
+/* ══════════════════════════════════════
+   REGISTER CTA — full bleed editorial
+   ══════════════════════════════════════ */
+#register {
+  position: relative;
+  overflow: hidden;
+  padding: var(--s24) 0;
+  background: var(--abyss);
+}
+.reg-glow {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,.07) 0%, transparent 65%);
+  pointer-events: none;
+  animation: breathe 9s ease-in-out infinite;
+}
+@keyframes breathe { 0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.08)} }
+.reg-corners span {
+  position: absolute;
+  width: 36px; height: 36px;
+  border-color: rgba(201,168,76,.22);
+  border-style: solid;
+  border-width: 0;
+}
+.reg-corners span:nth-child(1) { top: var(--s10); left: var(--s10); border-top-width: 1px; border-left-width: 1px; }
+.reg-corners span:nth-child(2) { top: var(--s10); right: var(--s10); border-top-width: 1px; border-right-width: 1px; }
+.reg-corners span:nth-child(3) { bottom: var(--s10); left: var(--s10); border-bottom-width: 1px; border-left-width: 1px; }
+.reg-corners span:nth-child(4) { bottom: var(--s10); right: var(--s10); border-bottom-width: 1px; border-right-width: 1px; }
+.reg-inner {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--s10);
+}
+.reg-eyebrow {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s4);
+}
+.reg-eyebrow::before, .reg-eyebrow::after {
+  content: '';
+  width: 30px; height: 1px;
+  background: var(--gold);
+}
+.reg-h {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: .9;
+  letter-spacing: -.04em;
+  color: var(--shore);
+  margin-bottom: var(--s6);
+}
+.reg-h em { font-style: italic; font-weight: 300; color: var(--gold); }
+.reg-sub {
+  font-family: var(--f-head);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  color: var(--dusk);
+  line-height: 1.7;
+  margin-bottom: var(--s10);
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.reg-btns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s4);
+  flex-wrap: wrap;
+  margin-bottom: var(--s8);
+}
+.reg-ig {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  transition: color var(--t-fast);
+}
+.reg-ig:hover { color: var(--gold); }
+
+/* ══════════════════════════════════════
+   FOOTER
+   ══════════════════════════════════════ */
+footer {
+  background: var(--void);
+  border-top: 1px solid var(--rule);
+  padding: var(--s20) 0 var(--s8);
+}
+.ft-top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: var(--s16);
+  padding-bottom: var(--s12);
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: var(--s8);
+}
+.ft-brand-name {
+  font-family: var(--f-head);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--shore);
+  margin-bottom: var(--s2);
+  line-height: 1.2;
+}
+.ft-brand-motto {
+  font-family: var(--f-head);
+  font-style: italic;
+  font-weight: 300;
+  font-size: .9rem;
+  color: var(--gold);
+  margin-bottom: var(--s6);
+}
+.ft-brand-reg {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .06em;
+  color: rgba(122,116,104,.4);
+  line-height: 1.8;
+}
+.ft-col h5 {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s6);
+  padding-bottom: var(--s3);
+  border-bottom: 1px solid var(--rule);
+}
+.ft-col ul { display: flex; flex-direction: column; gap: var(--s3); }
+.ft-col ul a {
+  font-family: var(--f-body);
+  font-size: var(--body-sm);
+  color: var(--dusk);
+  transition: color var(--t-fast);
+  letter-spacing: .02em;
+}
+.ft-col ul a:hover { color: var(--gold); }
+.ft-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s4);
+}
+.ft-copy {
+  font-family: var(--f-body);
+  font-size: var(--label);
+  letter-spacing: .06em;
+  color: rgba(122,116,104,.35);
+}
+.ft-soc {
+  display: flex;
+  gap: var(--s6);
+}
+.ft-soc a {
+  font-family: var(--f-ui);
+  font-size: var(--label);
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  transition: color var(--t-fast);
+}
+.ft-soc a:hover { color: var(--gold); }
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+   ══════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .hero-main { grid-template-columns: 1fr; padding: var(--s8) var(--s6); }
+  .hero-col-rule { display: none; }
+  .hero-meta-panel { display: none; }
+  .prize-grid { grid-template-columns: repeat(2, 1fr); }
+  .prize-cell:nth-child(2n) { border-right: none; }
+  .prize-cell:nth-child(2n+1) { border-right: 1px solid var(--rule); }
+  .ft-top { grid-template-columns: 1fr 1fr; gap: var(--s10); }
+}
+@media (max-width: 768px) {
+  :root { --s10: 1.25rem; }
+  #nav { padding: var(--s4) var(--s6); }
+  #nav.scrolled { padding: var(--s3) var(--s6); }
+  .nav-links { display: none; }
+  #ham { display: flex; }
+  .about-cols {
+    grid-template-columns: 1fr;
+    border: 1px solid var(--rule);
+  }
+  .about-rule { display: none; }
+  .about-col { border-bottom: 1px solid var(--rule); }
+  .about-col:last-child { border-bottom: none; }
+  .comm-entry { grid-template-columns: 40px 1fr; gap: var(--s4); }
+  .comm-topic { display: none; }
+  .comm-arrow { display: none; }
+  .prize-hero-strip { grid-template-columns: 1fr; }
+  .prize-hero-rule { display: none; }
+  .prize-grid { grid-template-columns: 1fr; }
+  .prize-cell { border-right: none !important; }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .benefit-item { border-right: none; }
+  .benefit-item:nth-last-child(-n+2) { border-bottom: 1px solid var(--rule); }
+  .benefit-item:last-child { border-bottom: none; }
+  .advisory-grid { grid-template-columns: 1fr; }
+  .founders-grid { grid-template-columns: 1fr; }
+  .ft-top { grid-template-columns: 1fr; gap: var(--s8); }
+  .ft-bottom { flex-direction: column; text-align: center; }
+  .hero-dateline { padding: var(--s3) var(--s6); }
+  .hero-bottom-strip { padding: var(--s4) var(--s6); }
+  .sched-table .td-type { display: none; }
+  .sched-table .td-time { width: 90px; }
+  .reg-corners span { display: none; }
+  .sec-head { grid-template-columns: 1fr; gap: 0; }
+  .sec-head-num { font-size: 4rem; margin-bottom: var(--s3); }
+  .w { padding: 0 var(--s6); }
+}
+@media (max-width: 480px) {
+  .hero-h1 { font-size: 2.8rem; }
+  .hero-cta-row { flex-direction: column; align-items: flex-start; }
+  .prize-hero-num-cell { padding: var(--s6) var(--s6); }
+  .prize-big-num { font-size: 4.5rem; }
+  .reg-btns { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- Read Progress -->
+<div id="bar"></div>
+
+<!-- ════════════ NAV ════════════ -->
+<nav id="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-title">The Aether Youth Summit</div>
+    <div class="nav-logo-sub">Aude · Age · Ascende · 2026</div>
+  </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#committees">Committees</a>
+    <a href="#prizes">Prizes</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#advisory">Advisory</a>
+    <a href="https://forms.gle/23fUZqJceQmK7bDB9" target="_blank" rel="noopener noreferrer" class="nav-reg">Register →</a>
+  </div>
+  <div id="ham" onclick="toggleMob()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Overlay -->
+<div id="mob-overlay">
+  <a href="#about" onclick="toggleMob()">About</a>
+  <a href="#committees" onclick="toggleMob()">Committees</a>
+  <a href="#prizes" onclick="toggleMob()">Prizes</a>
+  <a href="#schedule" onclick="toggleMob()">Schedule</a>
+  <a href="#advisory" onclick="toggleMob()">Advisory</a>
+  <a href="#founders" onclick="toggleMob()">Founders</a>
+  <a href="https://forms.gle/23fUZqJceQmK7bDB9" target="_blank" rel="noopener noreferrer" class="mob-reg" onclick="toggleMob()">Register Now →</a>
+</div>
+
+<!-- ════════════ HERO ════════════ -->
+<section id="hero">
+  <canvas id="star-canvas" aria-hidden="true"></canvas>
+
+  <!-- Broadsheet dateline -->
+  <div class="hero-dateline rv">
+    <span>Vol. I · Est. 2026</span>
+    <div class="hero-dateline-center">The Aether Youth Summit · Regd. MSMED 2006 · NIC-8550</div>
+    <span>New Delhi, India</span>
+  </div>
+
+  <!-- Main content -->
+  <div class="hero-main">
+    <div>
+      <div class="hero-eyebrow rv">8–9 August 2026 · University of Delhi · Hybrid</div>
+      <h1 class="hero-h1 rv d1">
+        Aude.<br>Age.<br>Ascende.
+        <em>The summit people remember.</em>
+      </h1>
+      <p class="hero-kicker rv d2">
+        Not another MUN. This is where performance is rewarded,
+        presence is noticed, and the next generation of leaders is forged.
+      </p>
+      <div class="hero-cta-row rv d3">
+        <a href="https://forms.gle/23fUZqJceQmK7bDB9" target="_blank" rel="noopener noreferrer" class="btn-gold">
+          Register as Delegate ↗
+        </a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwlE_5WC-_HoTTTcQJAW0-I6Dn2neBQY54yrjWEzUkjjc8Qw/viewform" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+          Join Secretariat
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-col-rule"></div>
+
+    <!-- Meta panel — right column -->
+    <div class="hero-meta-panel rv d2">
+      <div class="hmp-item">
+        <div class="hmp-label">Dates</div>
+        <div class="hmp-val">8–9 August 2026</div>
+      </div>
+      <div class="hmp-item">
+        <div class="hmp-label">Venue</div>
+        <div class="hmp-val">University of Delhi</div>
+      </div>
+      <div class="hmp-item">
+        <div class="hmp-label">Format</div>
+        <div class="hmp-val">Hybrid — Physical + Virtual</div>
+      </div>
+      <div class="hmp-item">
+        <div class="hmp-label">Committees</div>
+        <div class="hmp-val">8 Active Committees</div>
+      </div>
+      <div class="hmp-item">
+        <div class="hmp-label">Prize Pool</div>
+        <div class="hmp-val gold">₹1,00,000+</div>
+      </div>
+      <div class="hmp-item">
+        <div class="hmp-label">Instagram</div>
+        <div class="hmp-val">
+          <a href="https://instagram.com/aetheryouthsummit" target="_blank" rel="noopener noreferrer" style="color:var(--gold);border-bottom:1px solid rgba(201,168,76,.3);">@aetheryouthsummit</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom strip -->
+  <div class="hero-bottom-strip rv">
+    <span class="hero-badge first">WHO</span>
+    <span class="hero-badge">UNHRC</span>
+    <span class="hero-badge">UNEA</span>
+    <span class="hero-badge">IAEA</span>
+    <span class="hero-badge">AIPPM</span>
+    <span class="hero-badge">UNCSW</span>
+    <span class="hero-badge">IPL</span>
+    <span class="hero-badge">IP Press</span>
+    <div class="hero-scroll-cue">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ MARQUEE ════════════ -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <!-- First copy -->
+    <span class="marquee-item accent">Aude. Age. Ascende.</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">University of Delhi</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">8–9 August 2026</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">₹1,00,000+ Prize Pool</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">WHO · UNHRC · UNEA · IAEA</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">AIPPM · UNCSW · IPL · IP</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">Hybrid Mode</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">ECA Certification · LOR · Internships</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">Apple Product · Titan Watch · Cash Prizes</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">Regd. MSMED 2006 · NIC-8550</span>
+    <span class="marquee-sep"></span>
+    <!-- Second copy — seamless loop -->
+    <span class="marquee-item accent">Aude. Age. Ascende.</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">University of Delhi</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">8–9 August 2026</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">₹1,00,000+ Prize Pool</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">WHO · UNHRC · UNEA · IAEA</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">AIPPM · UNCSW · IPL · IP</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">Hybrid Mode</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">ECA Certification · LOR · Internships</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item accent">Apple Product · Titan Watch · Cash Prizes</span>
+    <span class="marquee-sep"></span>
+    <span class="marquee-item">Regd. MSMED 2006 · NIC-8550</span>
+    <span class="marquee-sep"></span>
+  </div>
+</div>
+
+<!-- ════════════ ABOUT ════════════ -->
+<section id="about" class="section">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">01</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">About Aether</div>
+        <h2 class="sec-h2">Not another MUN.<br><em>The one they remember.</em></h2>
+        <p class="sec-sub">A premium hybrid conference where intellect meets ambition — and ambition gets rewarded.</p>
+      </div>
+    </div>
+    <div class="about-cols rv">
+      <div class="about-col">
+        <div class="about-col-num" id="cnt-committees">8</div>
+        <div class="about-col-lbl">Committees</div>
+        <div class="about-col-txt">Eight arenas of consequence — from global health to nuclear governance. Every debate matters. Every delegate is seen.</div>
+      </div>
+      <div class="about-rule"></div>
+      <div class="about-col">
+        <div class="about-col-num">₹1L+</div>
+        <div class="about-col-lbl">Prize Pool</div>
+        <div class="about-col-txt">Because effort deserves <strong>more than applause</strong>. Apple products, Titan Watches, Amazon vouchers, Spotify, YouTube Premium, and direct cash prizes across committees.</div>
+      </div>
+      <div class="about-rule"></div>
+      <div class="about-col">
+        <div class="about-col-num">DU</div>
+        <div class="about-col-lbl">University of Delhi · Hybrid</div>
+        <div class="about-col-txt">Attend in person at the University of Delhi or participate virtually. <strong>Same stage. Same stakes.</strong> ECA-supportive certification valid for DU admissions.</div>
+      </div>
+    </div>
+    <div class="about-tags rv">
+      <span class="about-tag">Hybrid Conference</span>
+      <span class="about-tag">ECA Certified</span>
+      <span class="about-tag">DU Admissions</span>
+      <span class="about-tag">LOR Available</span>
+      <span class="about-tag">Internship Pathways</span>
+      <span class="about-tag">Research Guides</span>
+      <span class="about-tag">Regd. MSMED 2006</span>
+      <span class="about-tag">NIC Code-8550</span>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ COMMITTEES ════════════ -->
+<section id="committees" class="section alt">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">02</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">Committees</div>
+        <h2 class="sec-h2">Eight arenas<br><em>of consequence</em></h2>
+        <p class="sec-sub">Where the world's most pressing debates unfold — and your voice carries weight.</p>
+      </div>
+    </div>
+    <div class="comm-index">
+      <div class="comm-entry rv d1">
+        <div class="comm-n">01</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">WHO</div>
+          <div class="comm-name">World Health<br>Organization</div>
+        </div>
+        <div class="comm-topic">The Ultra-Processed Food Epidemic: Regulating the Global Food Industry's Role in the Non-Communicable Disease Crisis Among Youth</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d2">
+        <div class="comm-n">02</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">UNHRC</div>
+          <div class="comm-name">Human Rights<br>Council</div>
+        </div>
+        <div class="comm-topic">Biometric Surveillance, State-Controlled Digital Identity Systems, and the Erosion of Civil Liberties in Democratic Nations</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d3">
+        <div class="comm-n">03</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">UNEA <span class="comm-badge">Beginner</span></div>
+          <div class="comm-name">UN Environment<br>Assembly</div>
+        </div>
+        <div class="comm-topic">Reviving the Global Plastics Treaty: Bridging the Divide Between Production Limits and Waste Management Approaches</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d4">
+        <div class="comm-n">04</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">IAEA <span class="comm-badge">Double Del.</span></div>
+          <div class="comm-name">Intl. Atomic<br>Energy Agency</div>
+        </div>
+        <div class="comm-topic">Governing the Global Expansion of Civilian Nuclear Energy: Technology Access, Safety Standards, and the Risk of Proliferation</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d5">
+        <div class="comm-n">05</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">AIPPM</div>
+          <div class="comm-name">All India Political<br>Parties Meet</div>
+        </div>
+        <div class="comm-topic">Delimitation and Its Impact on Parliamentary Representation of Southern States</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d6">
+        <div class="comm-n">06</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">UNCSW</div>
+          <div class="comm-name">Comm. on Status<br>of Women</div>
+        </div>
+        <div class="comm-topic">Strengthening Legal Frameworks to Combat Sexual Violence Against Women and Ensure Timely Justice</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d7">
+        <div class="comm-n">07</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">IPL <span class="comm-badge">Special</span></div>
+          <div class="comm-name">Indian Premier<br>League</div>
+        </div>
+        <div class="comm-topic">Mock Auction — Strategy, negotiation, and team-building instincts tested in a simulated IPL auction environment.</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+      <div class="comm-entry rv d8">
+        <div class="comm-n">08</div>
+        <div class="comm-id-wrap">
+          <div class="comm-id">IP <span class="comm-badge">Press Corps</span></div>
+          <div class="comm-name">International<br>Press</div>
+        </div>
+        <div class="comm-topic">Photographers, Journalists &amp; Caricaturists — Cover, create, and chronicle history as it happens inside Aether.</div>
+        <div class="comm-arrow">Explore ↗</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ PRIZES ════════════ -->
+<section id="prizes" class="section">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">03</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">Prizes &amp; Incentives</div>
+        <h2 class="sec-h2">Compete for<br><em>what actually matters</em></h2>
+      </div>
+    </div>
+    <!-- Featured prize + big number -->
+    <div class="prize-hero-strip rv">
+      <div class="prize-hero-num-cell">
+        <div class="prize-big-num">₹1L+</div>
+        <div class="prize-big-lbl">Total Prize Pool · All Committees</div>
+      </div>
+      <div class="prize-hero-rule"></div>
+      <div class="prize-hero-feature">
+        <div class="prize-feature-icon">🍎</div>
+        <div class="prize-feature-name">Apple Product — Top Recruiter Award</div>
+        <div class="prize-feature-desc">The delegate who brings in the highest number of registrations walks away with an Apple product. Hustle. Recruit. Win.</div>
+        <span class="prize-feature-tag">Highest Recruiter Reward</span>
+      </div>
+    </div>
+    <!-- Prize grid -->
+    <div class="prize-grid rv">
+      <div class="prize-cell">
+        <div class="prize-cell-icon">⌚</div>
+        <div class="prize-cell-name">Titan Watch</div>
+        <div class="prize-cell-desc">Exotic gifts including Titan Watch + merchandise worth ₹15,000+</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">🎁</div>
+        <div class="prize-cell-name">Amazon Gift Vouchers</div>
+        <div class="prize-cell-desc">Premium vouchers distributed across committees and events</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">🎵</div>
+        <div class="prize-cell-name">Spotify &amp; YouTube Premium</div>
+        <div class="prize-cell-desc">Premium subscriptions for outstanding performers</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">💰</div>
+        <div class="prize-cell-name">Direct Cash Prizes</div>
+        <div class="prize-cell-desc">Real cash recognition across all 8 committees</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">🏆</div>
+        <div class="prize-cell-name">Certificates &amp; Trophies</div>
+        <div class="prize-cell-desc">ECA-supportive certification valid for DU admissions</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">✉️</div>
+        <div class="prize-cell-name">Letters of Recommendation</div>
+        <div class="prize-cell-desc">LORs signed by advisory board for standout performers</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">🤝</div>
+        <div class="prize-cell-name">Internship Opportunities</div>
+        <div class="prize-cell-desc">Direct pathways to internships and research training</div>
+      </div>
+      <div class="prize-cell">
+        <div class="prize-cell-icon">🌐</div>
+        <div class="prize-cell-name">MUN Networking</div>
+        <div class="prize-cell-desc">Access to top circuit members + specialized research guides</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ BENEFITS ════════════ -->
+<section id="benefits" class="section alt">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">04</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">What You Get</div>
+        <h2 class="sec-h2">Every delegate<br><em>leaves richer</em></h2>
+      </div>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-item rv d1">
+        <div class="benefit-check">
+          <svg viewBox="0 0 10 10" fill="none"><polyline points="1.5,5.5 4,8 8.5,2" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="benefit-title">ECA-Supportive Certification</div>
+          <div class="benefit-desc">Valid for DU admissions — a credential with real institutional weight beyond the standard participation certificate</div>
+        </div>
+      </div>
+      <div class="benefit-item rv d2">
+        <div class="benefit-check">
+          <svg viewBox="0 0 10 10" fill="none"><polyline points="1.5,5.5 4,8 8.5,2" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="benefit-title">Specialized Research Guides</div>
+          <div class="benefit-desc">Curated topic background guides prepared by the Aether research team — sharp preparation for every committee</div>
+        </div>
+      </div>
+      <div class="benefit-item rv d3">
+        <div class="benefit-check">
+          <svg viewBox="0 0 10 10" fill="none"><polyline points="1.5,5.5 4,8 8.5,2" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="benefit-title">Top MUN Circuit Networking</div>
+          <div class="benefit-desc">Access to the premier MUN circuit — connections that don't end when the gavel falls on Day 2</div>
+        </div>
+      </div>
+      <div class="benefit-item rv d4">
+        <div class="benefit-check">
+          <svg viewBox="0 0 10 10" fill="none"><polyline points="1.5,5.5 4,8 8.5,2" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="benefit-title">Hybrid Participation</div>
+          <div class="benefit-desc">Attend physically at University of Delhi or join virtually — your choice, your terms, same prestige and same prizes</div>
+        </div>
+      </div>
+      <div class="benefit-item rv d5">
+        <div class="benefit-check">
+          <svg viewBox="0 0 10 10" fill="none"><polyline points="1.5,5.5 4,8 8.5,2" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="benefit-title">Curated Social Events</div>
+          <div class="benefit-desc">Double-day social events designed for real interaction, not just photographs — ambition meets genuine fun</div>
+        </div>
+      </div>
+      <div class="benefit-item rv d6">
+        <div class="benefit-check">
+          <svg viewBox="0 0 10 10" fill="none"><polyline points="1.5,5.5 4,8 8.5,2" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="benefit-title">Grand Afterparty</div>
+          <div class="benefit-desc">The summit's crowning celebration — where ambition meets music, memory, and the Aether community after adjournment</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ SCHEDULE ════════════ -->
+<section id="schedule" class="section">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">05</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">Tentative Schedule</div>
+        <h2 class="sec-h2">Two days<br><em>of history</em></h2>
+        <p class="sec-sub">8–9 August 2026 · University of Delhi · Hybrid mode</p>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="sched-nav">
+        <button class="sched-tab active" onclick="showDay(0)">Day 1 · Aug 8</button>
+        <button class="sched-tab" onclick="showDay(1)">Day 2 · Aug 9</button>
+      </div>
+      <div class="sched-pane active" id="sp0">
+        <table class="sched-table">
+          <tr>
+            <td class="td-time">08:30 – 09:30</td>
+            <td><div class="td-event">Delegate Registration &amp; Welcome</div><div class="td-desc">Credential verification, delegate kits distribution, networking with fellow delegates from across the country</div></td>
+            <td class="td-type"><span class="stype st-s">Setup</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">09:30 – 10:30</td>
+            <td><div class="td-event">Inauguration Ceremony</div><div class="td-desc">Opening remarks from the Secretary-General, advisory board introduction, and the official declaration of Aether open</div></td>
+            <td class="td-type"><span class="stype st-c">Ceremony</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">10:45 – 13:30</td>
+            <td><div class="td-event">Committee Session I</div><div class="td-desc">Opening speeches, agenda setting, and the first round of formal debate across all 8 active committees</div></td>
+            <td class="td-type"><span class="stype st-e">Committee</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">13:30 – 14:30</td>
+            <td><div class="td-event">Networking Lunch</div><div class="td-desc">Complimentary lunch — the informal caucus continues over the table</div></td>
+            <td class="td-type"><span class="stype st-s">Break</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">14:30 – 17:30</td>
+            <td><div class="td-event">Committee Session II</div><div class="td-desc">Unmoderated caucus, working papers, and moderated debate. IPL Mock Auction begins in parallel.</div></td>
+            <td class="td-type"><span class="stype st-e">Committee</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">17:45 – 19:00</td>
+            <td><div class="td-event">Day 1 Social Event</div><div class="td-desc">Delegate mixer, talent showcase, and ambassador challenges — designed for real connection</div></td>
+            <td class="td-type"><span class="stype st-s">Social</span></td>
+          </tr>
+        </table>
+      </div>
+      <div class="sched-pane" id="sp1">
+        <table class="sched-table">
+          <tr>
+            <td class="td-time">09:00 – 09:30</td>
+            <td><div class="td-event">Day 2 Briefing</div><div class="td-desc">Secretary-General's update, committee progress review, final day agenda</div></td>
+            <td class="td-type"><span class="stype st-s">Briefing</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">09:30 – 12:30</td>
+            <td><div class="td-event">Committee Session III</div><div class="td-desc">Draft resolution debate, formal voting procedures, and passage of resolutions. Press corps finalizes coverage.</div></td>
+            <td class="td-type"><span class="stype st-e">Committee</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">12:30 – 13:30</td>
+            <td><div class="td-event">Final Lunch Break</div><div class="td-desc">Last chance for cross-committee diplomacy over the table</div></td>
+            <td class="td-type"><span class="stype st-s">Break</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">13:30 – 15:30</td>
+            <td><div class="td-event">Committee Session IV — Final</div><div class="td-desc">Resolution finalization, position papers, and closing statements across all committees</div></td>
+            <td class="td-type"><span class="stype st-e">Committee</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">15:45 – 17:30</td>
+            <td><div class="td-event">Awards &amp; Closing Ceremony</div><div class="td-desc">Prize ceremony, special recognitions, and the Secretary-General's closing address</div></td>
+            <td class="td-type"><span class="stype st-a">Awards</span></td>
+          </tr>
+          <tr>
+            <td class="td-time">19:00 – Late</td>
+            <td><div class="td-event">Grand Afterparty 🎉</div><div class="td-desc">The summit's crowning celebration — where ambition meets music and the Aether community gathers one last time</div></td>
+            <td class="td-type"><span class="stype st-c">Party</span></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ ADVISORY ════════════ -->
+<section id="advisory" class="section alt">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">06</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">Leadership</div>
+        <h2 class="sec-h2">Our Advisory<br><em>Board</em></h2>
+        <p class="sec-sub">Guided by veterans who don't just advise — they elevate.</p>
+      </div>
+    </div>
+    <div class="advisory-grid">
+      <!-- 1. Saksham Tuteja — FIRST as specified -->
+      <div class="adv-card rv d1">
+        <div class="adv-ghost" aria-hidden="true">ST</div>
+        <div class="adv-lead">
+          <div class="adv-mono">ST</div>
+          <div class="adv-lead-badge">Chief Advisor</div>
+        </div>
+        <div class="adv-name">Mr. Saksham<br>Tuteja</div>
+        <div class="adv-role">Chief Advisor</div>
+        <div class="adv-rule"></div>
+        <div class="adv-bio">Guiding Aether's strategic vision with expertise honed across the highest levels of the MUN circuit — the first pillar of Aether's leadership.</div>
+      </div>
+      <!-- 2. Rajat Sharma -->
+      <div class="adv-card rv d2">
+        <div class="adv-ghost" aria-hidden="true">RS</div>
+        <div class="adv-mono">RS</div>
+        <div class="adv-name">Mr. Rajat<br>Sharma</div>
+        <div class="adv-role">Chief Advisor</div>
+        <div class="adv-rule"></div>
+        <div class="adv-bio">Bringing deep experience in committee architecture and delegate mentorship to shape the intellectual backbone of Aether.</div>
+      </div>
+      <!-- 3. Advit Mittal -->
+      <div class="adv-card rv d3">
+        <div class="adv-ghost" aria-hidden="true">AM</div>
+        <div class="adv-mono">AM</div>
+        <div class="adv-name">Mr. Advit<br>Mittal</div>
+        <div class="adv-role">Strategic Advisor</div>
+        <div class="adv-rule"></div>
+        <div class="adv-bio">Shaping Aether's positioning and outreach through years of strategic summit leadership and MUN circuit experience.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ FOUNDERS ════════════ -->
+<section id="founders" class="section">
+  <div class="w">
+    <div class="sec-head rv">
+      <div class="sec-head-num">07</div>
+      <div class="sec-head-text">
+        <div class="sec-eyebrow">Founders</div>
+        <h2 class="sec-h2">The architects<br><em>of Aether</em></h2>
+      </div>
+    </div>
+    <div class="founders-grid">
+      <div class="founder-card rv d1">
+        <div class="founder-header">
+          <div class="founder-mono">ST</div>
+          <div>
+            <div class="founder-role">Founder</div>
+            <div class="founder-name">Shivank Tyagi</div>
+          </div>
+        </div>
+        <div class="founder-contacts">
+          <a href="tel:+919871464551" class="founder-link">
+            <span class="founder-link-ico">📞</span>+91 98714 64551
+          </a>
+          <a href="https://instagram.com/aetheryouthsummit" target="_blank" rel="noopener noreferrer" class="founder-link">
+            <span class="founder-link-ico">📷</span>@aetheryouthsummit
+          </a>
+        </div>
+      </div>
+      <div class="founder-card rv d2">
+        <div class="founder-header">
+          <div class="founder-mono">VA</div>
+          <div>
+            <div class="founder-role">Founder</div>
+            <div class="founder-name">Vihaann Anand</div>
+          </div>
+        </div>
+        <div class="founder-contacts">
+          <a href="tel:+917206257937" class="founder-link">
+            <span class="founder-link-ico">📞</span>+91 72062 57937
+          </a>
+          <a href="https://instagram.com/aetheryouthsummit" target="_blank" rel="noopener noreferrer" class="founder-link">
+            <span class="founder-link-ico">📷</span>@aetheryouthsummit
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ REGISTER ════════════ -->
+<section id="register">
+  <div class="reg-glow" aria-hidden="true"></div>
+  <div class="reg-corners" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="reg-inner rv">
+    <div class="reg-eyebrow">Join Us</div>
+    <h2 class="reg-h">
+      Be part of the<br>summit<br><em>people remember</em>
+    </h2>
+    <p class="reg-sub">
+      "You can attend another conference.<br>
+      Or you can be part of the one that defines you."
+    </p>
+    <div class="reg-btns">
+      <a href="https://forms.gle/23fUZqJceQmK7bDB9" target="_blank" rel="noopener noreferrer" class="btn-gold" style="font-size:.72rem;padding:.85rem 2.5rem">
+        Register as Delegate ↗
+      </a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwlE_5WC-_HoTTTcQJAW0-I6Dn2neBQY54yrjWEzUkjjc8Qw/viewform" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="font-size:.72rem;padding:.85rem 2.5rem">
+        Join the Secretariat
+      </a>
+    </div>
+    <a href="https://instagram.com/aetheryouthsummit" target="_blank" rel="noopener noreferrer" class="reg-ig">
+      <span>📷</span> @aetheryouthsummit
+    </a>
+  </div>
+</section>
+
+<!-- ════════════ FOOTER ════════════ -->
+<footer>
+  <div class="w">
+    <div class="ft-top">
+      <div>
+        <div class="ft-brand-name">The Aether Youth Summit</div>
+        <div class="ft-brand-motto">Aude. Age. Ascende.</div>
+        <div class="ft-brand-reg">
+          Registered under MSMED Act 2006<br>
+          NIC Code-8550 · New Delhi, India<br>
+          University of Delhi, 8–9 August 2026
+        </div>
+      </div>
+      <div class="ft-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#committees">Committees</a></li>
+          <li><a href="#prizes">Prizes</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#advisory">Advisory Board</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h5>Committees</h5>
+        <ul>
+          <li><a href="#committees">WHO</a></li>
+          <li><a href="#committees">UNHRC</a></li>
+          <li><a href="#committees">UNEA</a></li>
+          <li><a href="#committees">IAEA</a></li>
+          <li><a href="#committees">AIPPM</a></li>
+          <li><a href="#committees">UNCSW</a></li>
+          <li><a href="#committees">IPL</a></li>
+          <li><a href="#committees">IP Press</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+919871464551">Shivank · +91 98714 64551</a></li>
+          <li><a href="tel:+917206257937">Vihaann · +91 72062 57937</a></li>
+          <li><a href="https://instagram.com/aetheryouthsummit" target="_blank" rel="noopener noreferrer">@aetheryouthsummit</a></li>
+          <li><a href="https://forms.gle/23fUZqJceQmK7bDB9" target="_blank" rel="noopener noreferrer">Delegate Registration</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdwlE_5WC-_HoTTTcQJAW0-I6Dn2neBQY54yrjWEzUkjjc8Qw/viewform" target="_blank" rel="noopener noreferrer">Secretariat Application</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <div class="ft-copy">© 2026 The Aether Youth Summit · Regd. MSMED Act 2006 · NIC Code-8550 · All rights reserved.</div>
+      <div class="ft-soc">
+        <a href="https://instagram.com/aetheryouthsummit" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════ JAVASCRIPT ════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── Cursor ── */
+  const cur = document.getElementById('cur');
+  const curRing = document.getElementById('cur-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX;
+    my = e.clientY;
+    cur.style.left = mx + 'px';
+    cur.style.top  = my + 'px';
+  });
+
+  const interactables = 'a, button, [onclick]';
+  document.addEventListener('mouseover', e => {
+    if (e.target.closest(interactables)) document.body.classList.add('hovering');
+  });
+  document.addEventListener('mouseout', e => {
+    if (e.target.closest(interactables)) document.body.classList.remove('hovering');
+  });
+
+  function lerpCursor() {
+    rx += (mx - rx) * 0.095;
+    ry += (my - ry) * 0.095;
+    curRing.style.left = rx + 'px';
+    curRing.style.top  = ry + 'px';
+    requestAnimationFrame(lerpCursor);
+  }
+  lerpCursor();
+
+  /* ── Read Progress Bar ── */
+  const bar = document.getElementById('bar');
+  function updateBar() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+  }
+  window.addEventListener('scroll', updateBar, { passive: true });
+
+  /* ── Navbar ── */
+  const nav = document.getElementById('nav');
+  function updateNav() {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  }
+  window.addEventListener('scroll', updateNav, { passive: true });
+
+  /* ── Mobile Menu ── */
+  const ham = document.getElementById('ham');
+  const mob = document.getElementById('mob-overlay');
+  function toggleMob() {
+    ham.classList.toggle('open');
+    mob.classList.toggle('open');
+    document.body.style.overflow = mob.classList.contains('open') ? 'hidden' : '';
+  }
+  window.toggleMob = toggleMob;
+
+  /* ── Starfield Canvas ── */
+  (function initStars() {
+    const canvas = document.getElementById('star-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let W, H, stars = [], animId;
+
+    function resize() {
+      W = canvas.width  = canvas.offsetWidth;
+      H = canvas.height = canvas.offsetHeight;
+      buildStars();
+    }
+
+    function buildStars() {
+      stars = [];
+      const count = Math.floor((W * H) / 7000);
+      for (let i = 0; i < count; i++) {
+        stars.push({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: Math.random() * 1.2 + 0.15,
+          alpha: Math.random() * 0.6 + 0.1,
+          twink: Math.random() * Math.PI * 2,
+          speed: Math.random() * 0.008 + 0.003
+        });
+      }
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      stars.forEach(s => {
+        s.twink += s.speed;
+        const a = s.alpha * (0.55 + 0.45 * Math.sin(s.twink));
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(230,221,200,${a})`;
+        ctx.fill();
+      });
+      animId = requestAnimationFrame(draw);
+    }
+
+    const ro = new ResizeObserver(() => {
+      cancelAnimationFrame(animId);
+      resize();
+      draw();
+    });
+    ro.observe(canvas.parentElement);
+    resize();
+    draw();
+  })();
+
+  /* ── Scroll Reveal ── */
+  const revealEls = document.querySelectorAll('.rv');
+  const revealObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+  revealEls.forEach(el => revealObs.observe(el));
+
+  /* ── Schedule Tabs ── */
+  function showDay(idx) {
+    document.querySelectorAll('.sched-tab').forEach((t, i) => t.classList.toggle('active', i === idx));
+    document.querySelectorAll('.sched-pane').forEach((p, i) => p.classList.toggle('active', i === idx));
+  }
+  window.showDay = showDay;
+
+  /* ── Smooth Anchor Scroll ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── Hero Parallax ── */
+  const heroBgWord = document.querySelector('.hero-h1');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (heroBgWord && y < window.innerHeight) {
+      heroBgWord.style.transform = `translateY(${y * 0.12}px)`;
+    }
+  }, { passive: true });
+
+})();
+</script>
+</body>
+</html>
